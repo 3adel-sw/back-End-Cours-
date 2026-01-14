@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@theme {
+    --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+}
+
+* {
+    font-family: "DiodrumArabic", sans-serif;
+}
+body {
+    background: #ebeaf3;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+}
+html {
+    scroll-behavior: smooth;
+}
+:root {
+    --text-color: #342e84;
+    --primary: rgb(88, 40, 244);
+    --primary-hover: rgb(69, 26, 200);
+    --bg-rw: #342e84;
+}
+.button {
+    padding: 23px 28px;
+    border-radius: 180px;
+    display: flex;
+    align-items: center;
+}
+.button-white {
+    background: #fff;
+}
+.button-pr {
+    border: 1px solid #342e84;
+    background: linear-gradient(180deg, #342e84 0%, #6b63c8 108.89%);
+    color: #fff;
+}
+
+.row-img {
+    margin: 0;
+    padding: 0;
+    display: block;
+    transform: translateX(-1rem);
+}
+.card-about .img img {
+    background: transparent;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+.card-about .img img:hover {
+    transform: translateY(2%);
+}
+
+.splide ul li img {
+    cursor: pointer;
+}
+.splide ul li img:hover {
+    transform: translateY(2%);
+}
+
+.videos .container .grid img {
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+.videos .container .grid img:hover {
+    transform: translateY(2%);
+}
+
+.feedback-wrapper div img {
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+.feedback-wrapper div img:hover {
+    transform: translateY(2%);
+}
+.social-media div img {
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    opacity: 70;
+}
+.social-media div img:hover {
+    transform: translateY(4%);
+    opacity: 100;
+}
+
+.card-list.right::after {
+    content: "موصي به ";
+    width: 194px;
+    height: 98px;
+    background: #6c64cb;
+    position: absolute;
+    top: -24px;
+    left: -68px;
+    transform: rotate(318deg);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: white;
+}
